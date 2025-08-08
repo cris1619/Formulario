@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="lib/bootstrap/css/bootstrap.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap">
+    <title>Formulario de aplicacion</title>
+</head>
+<body>
+
+    <style>
+        body {
+            font-family: "Cabin", sans-serif;
+        }
+    </style>
+
+<body class="bg-light">
+
+    <div class="container my-5">
+        <div class="card shadow">
+            <div class="card-body">
+                <h3 class="fw-bold">Formularios de Aplicacion</h3>
+                <hr>
+                <p>Complete este formulario proporcionando su información personal, habilidades, experiencia y referencias. 
+                    Todos los campos marcados como obligatorios deben ser llenados antes de enviar la solicitud.</p>
+
+                <form>
+                    <div class="row mb-3">
+                        <label class="form-label"><strong>Nombres</strong></label>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="Nombre">
+                        </div>
+                        <div class="col">
+                            <input type="text" class="form-control" placeholder="Apellido">
+                        </div>
+                    </div>
+
+                    <!-- Birth Date -->
+                    <div class="mb-3">
+                        <label class="form-label"><strong>Fecha de Nacimiento</strong></label>
+                        <input type="date" class="form-control">
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col">
+                            <label class="form-label"><strong>Numero de telefono</strong></label>
+                            <div class="input-group">
+                                <span class="input-group-text"> 
+                                    <img src="img/bandera.png" width="30" height="20">
+                                </span>
+                                <input type="tel" id="phone-input" class="form-control" placeholder="(+57) 314 337 6449">
+                            </div>
+                        </div>
+                        <div class="col">
+                            <label class="form-label"><strong>Correo Electronico</strong></label>
+                            <input type="email" class="form-control" placeholder="ejemplo@correo.com">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label"><strong>Direccion</strong></label>
+                        <input type="text" class="form-control mb-2" placeholder="Calle # N° #-#">
+                        <div class="row g-2">
+                            <div class="col-md">
+                                <input type="text" class="form-control" placeholder="Departamento">
+                            </div>
+                            <div class="col-md">
+                                <input type="text" class="form-control" placeholder="Ciudad">
+                            </div>
+                            <div class="col-md">
+                                <select class="form-select">
+                                    <option>Rural</option>
+                                    <option>Urbano</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row g-2 mt-2">
+                            <div class="col-md">
+                                <input type="text" class="form-control" placeholder="Codigo Postal">
+                            </div>
+                            <div class="col-md">
+                                <select class="form-select">
+                                    <option>EE.UU</option>
+                                    <option selected  >Colombia</option>
+                                    <option>Mexico</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label"><strong>¿Cómo te refirieron a nosotros?</strong></label>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="newspaper">
+                            <label class="form-check-label" for="newspaper">Instagram</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="facebook">
+                            <label class="form-check-label" for="facebook">Facebook</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="twitter">
+                            <label class="form-check-label" for="twitter">Twitter</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="linkedin">
+                            <label class="form-check-label" for="linkedin">Reddit</label>
+                        </div>
+                        <div class="input-group mt-2">
+                            <div class="input-group-text">
+                                <input class="form-check-input mt-0" type="checkbox">
+                            </div>
+                            <input type="text" class="form-control" placeholder="Otros">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label"><strong>Subir currículum:</strong></label>
+                        <input class="form-control" type="file">
+                    </div>
+
+                    <h5 class="fw-bold mt-4">Habilidades y capacitación laboral</h5>
+                    <div class="mb-3">
+                        <label class="form-label">Describa sus habilidades</label>
+                        <input type="text" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Capacitación o Certificaciones</label>
+                        <input class="form-control" type="file" multiple>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">Recomendaciones</h5>
+                    <p>Por favor, suba dos recomendaciones.</p>
+                    <div class="mb-3">
+                        <label class="form-label">Primera recomendación</label>
+                        <input class="form-control" type="file">
+                        <textarea name="descripcion" class="form-control" id="descripcion"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Segunda recomendación</label>
+                        <input class="form-control" type="file">
+                        <textarea name="descripcion" class="form-control" id="descripcion2"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-outline-secondary"> <a href="https://www.correomagico.com/mobile/images/jpg/felicitaciones_abrazo.jpg" target="_blank"> Enviar Recomendacion </a></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="lib/bootstrap/js/bootstrap.js"></script>
+</body>
+</html>
